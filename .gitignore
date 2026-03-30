@@ -1,0 +1,27 @@
+# GLOBAL
+node_modules/
+.env
+.env.*
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# BACKEND
+backend/node_modules/
+backend/.env
+backend/.webjs_auth/
+backend/.webjs_cache/
+backend/used_image/
+
+# FRONTEND
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# IDE
+.vscode/
+.idea/
